@@ -92,7 +92,7 @@ export default function AdminLayout() {
       <aside className="w-64 bg-white border-r border-line flex flex-col shrink-0">
         <div className="h-16 flex items-center px-6 border-b border-line shrink-0">
           <span className="text-xl font-bold text-brand-600 tracking-tight">
-            Arthbix<span className="text-ink">.</span> Admin
+            ARTHVIX <span className="text-ink">.</span> Admin
           </span>
         </div>
 
