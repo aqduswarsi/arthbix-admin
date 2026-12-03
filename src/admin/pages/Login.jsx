@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Navigate, useNavigate } from "react-router-dom";
 import { Lock, Mail, ArrowRight } from "lucide-react";
 
-const API_URL = "https://arthbix-backend.onrender.com/api";
+const API_URL = "https://arthvix-backend.onrender.com/api";
 
 export default function Login() {
   const navigate = useNavigate();
@@ -79,7 +79,7 @@ export default function Login() {
         {/* Header Banner */}
         <div className="bg-brand-600 p-8 text-center text-white">
           <h1 className="text-3xl font-bold tracking-tight">
-            Arthbix<span className="text-brand-200">.</span>
+            Arthvix<span className="text-brand-200">.</span>
           </h1>
           <p className="text-brand-100 mt-2 text-sm">Admin Panel Login</p>
         </div>
@@ -107,7 +107,7 @@ export default function Login() {
                   type="email"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
-                  placeholder="admin@arthbix.com"
+                  placeholder="admin@arthvix.com"
                   className="w-full pl-10 pr-4 py-2.5 bg-page border border-line rounded-lg text-sm focus:outline-none focus:border-brand-500 focus:ring-1 focus:ring-brand-500 transition-all"
                   required
                 />

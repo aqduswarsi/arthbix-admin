@@ -109,7 +109,7 @@ export default function CourseDetail() {
             Enrol in the app
           </Link>
           <p className="mt-3 text-center text-xs text-body">
-            Purchases and course access happen in the Arthbix app.
+            Purchases and course access happen in the Arthvix app.
           </p>
         </aside>
       </div>

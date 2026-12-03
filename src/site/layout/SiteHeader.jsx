@@ -24,7 +24,7 @@ export default function SiteHeader() {
           onClick={() => setOpen(false)}
           className="text-xl font-semibold tracking-tight text-ink"
         >
-          Arthbix<span className="text-brand-600">.</span>
+          Arthvix<span className="text-brand-600">.</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">

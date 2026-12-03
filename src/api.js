@@ -1,7 +1,7 @@
-export const BASE_URL = "https://arthbix-backend.onrender.com";
+export const BASE_URL = "https://arthvix-backend.onrender.com";
 export const API_URL = `${BASE_URL}/api`;
 
-// turn "/uploads/abc.webp" into "https://arthbix-backend.onrender.com/uploads/abc.webp"
+// turn "/uploads/abc.webp" into "https://arthvix-backend.onrender.com/uploads/abc.webp"
 export const imageUrl = (path) => (path ? `${BASE_URL}${path}` : "");
 
 export const getToken = () => localStorage.getItem("adminToken");

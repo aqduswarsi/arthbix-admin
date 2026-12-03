@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Navigate, Outlet, useLocation } from "react-router-dom";
 
-const API_URL = "https://arthbix-backend.onrender.com/api";
+const API_URL = "https://arthvix-backend.onrender.com/api";
 
 export default function ProtectedRoute() {
   const location = useLocation();

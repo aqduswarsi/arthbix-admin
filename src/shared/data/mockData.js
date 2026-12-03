@@ -1,8 +1,8 @@
 export const brand = {
-  name: "Arthbix Professional Academy",
-  shortName: "Arthbix",
+  name: "Arthvix Professional Academy",
+  shortName: "Arthvix",
   tagline: "Learn practical skills. Build a career you control.",
-  email: "support@arthbix.com",
+  email: "support@arthvix.com",
   location: "India",
 };
 

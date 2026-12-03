@@ -50,7 +50,7 @@ export default function AppDownloadBanner() {
             <Smartphone size={24} />
           </div>
           <h2 className="text-2xl font-semibold text-white md:text-3xl">
-            Take Arthbix with you
+            Take Arthvix with you
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-white/80 md:text-base">
             Learn on the go, track your earnings and share your referral link

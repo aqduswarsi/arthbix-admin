@@ -8,7 +8,7 @@ export default function SiteFooter() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-3">
         <div>
           <p className="text-xl font-semibold text-white">
-            Arthbix<span className="text-brand-500">.</span>
+            Arthvix<span className="text-brand-500">.</span>
           </p>
           <p className="mt-3 max-w-xs text-sm leading-relaxed text-slate-400">
             {brand.tagline}
