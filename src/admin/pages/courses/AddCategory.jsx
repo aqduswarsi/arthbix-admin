@@ -29,6 +29,16 @@ export default function AddCategory() {
     setError("");
 
     try {
+      // Get existing authentication token
+      const token = localStorage.getItem("token");
+
+      // Validate authentication token
+      if (!token) {
+        throw new Error(
+          "Authentication token not found. Please check your login session.",
+        );
+      }
+
       const response = await fetch(
         "https://arthvix-backend.onrender.com/api/course-categories",
         {
